@@ -37,4 +37,4 @@ flowchart LR
 
 - [Librosa spectral detector (`--detector librosa`)](https://editor.praison.ai/docs/detection/librosa.md)
 - [Ensemble detector (`--detector ensemble`)](https://editor.praison.ai/docs/detection/ensemble.md)
-- [Installation](https://editor.praison.ai/docs/install.md)
+- [Stem Cache](https://editor.praison.ai/docs/demix/cache.md)

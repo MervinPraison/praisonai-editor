@@ -38,4 +38,4 @@ result = edit_media(
 
 - [`speech_only` preset](https://editor.praison.ai/docs/presets/speech_only.md)
 - [`songs_only` preset](https://editor.praison.ai/docs/presets/songs_only.md)
-- [`convert` — Convert between formats](https://editor.praison.ai/docs/commands/convert.md)
+- [`clean` preset](https://editor.praison.ai/docs/presets/clean.md)

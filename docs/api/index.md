@@ -44,4 +44,4 @@ flowchart LR
 
 - [`edit` — Full editing pipeline](https://editor.praison.ai/docs/commands/edit.md)
 - [Agent Tools](https://editor.praison.ai/docs/agent/tools.md)
-- [Extending with Protocols](https://editor.praison.ai/docs/protocols.md)
+- [About PraisonAI Editor](https://editor.praison.ai/docs/about.md)

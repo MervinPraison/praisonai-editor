@@ -67,5 +67,6 @@ agent.start("Transcribe the interview and then clean it up for a podcast")
 
 ## Related pages
 
-- [AI Agent Prompt-Based Editing](https://editor.praison.ai/docs/agent/prompt-edit.md)
 - [Python API Overview](https://editor.praison.ai/docs/api.md)
+- [AI Agent Prompt-Based Editing](https://editor.praison.ai/docs/agent/prompt-edit.md)
+- [Content Detection Overview](https://editor.praison.ai/docs/detection.md)

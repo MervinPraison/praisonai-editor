@@ -47,4 +47,4 @@ praisonai-editor edit FILE --preset songs_only --detector ensemble
 
 - [Content Detection Overview](https://editor.praison.ai/docs/detection.md)
 - [`plan` — Preview the edit plan](https://editor.praison.ai/docs/commands/plan.md)
-- [`edit` — Full editing pipeline](https://editor.praison.ai/docs/commands/edit.md)
+- [`no_silence` preset](https://editor.praison.ai/docs/presets/no_silence.md)

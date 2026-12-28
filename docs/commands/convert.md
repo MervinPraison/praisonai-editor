@@ -66,5 +66,5 @@ praisonai-editor convert INPUT [OPTIONS]
 ## Related pages
 
 - [`transcribe` — Audio/video to text](https://editor.praison.ai/docs/commands/transcribe.md)
-- [`no_silence` preset](https://editor.praison.ai/docs/presets/no_silence.md)
 - [`probe` — Inspect media metadata](https://editor.praison.ai/docs/commands/probe.md)
+- [`no_silence` preset](https://editor.praison.ai/docs/presets/no_silence.md)

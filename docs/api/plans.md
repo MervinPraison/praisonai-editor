@@ -57,5 +57,5 @@ silences   = detect_silences(transcript.words, duration, min_silence=1.5)
 ## Related pages
 
 - [Custom Editor](https://editor.praison.ai/docs/protocols/editor.md)
-- [`plan` — Preview the edit plan](https://editor.praison.ai/docs/commands/plan.md)
 - [AI Agent Prompt-Based Editing](https://editor.praison.ai/docs/agent/prompt-edit.md)
+- [`plan` — Preview the edit plan](https://editor.praison.ai/docs/commands/plan.md)

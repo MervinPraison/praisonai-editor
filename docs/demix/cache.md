@@ -50,4 +50,4 @@ print(has_demucs())  # True / False
 
 - [🎵 Stem Separation (Demix)](https://editor.praison.ai/docs/demix.md)
 - [Artifacts & Caching](https://editor.praison.ai/docs/artifacts.md)
-- [Installation](https://editor.praison.ai/docs/install.md)
+- [`probe` — Inspect media metadata](https://editor.praison.ai/docs/commands/probe.md)

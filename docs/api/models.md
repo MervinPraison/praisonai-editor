@@ -42,4 +42,4 @@ result.to_dict()        # dict
 
 - [🎵 Stem Separation (Demix)](https://editor.praison.ai/docs/demix.md)
 - [`edit_media()` — Main API](https://editor.praison.ai/docs/api/edit_media.md)
-- [Python API Overview](https://editor.praison.ai/docs/api.md)
+- [Privacy Policy](https://editor.praison.ai/docs/privacy.md)

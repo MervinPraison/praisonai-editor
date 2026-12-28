@@ -2345,3 +2345,73 @@ rm -rf ~/.praisonai/editor/
   ]
 }
 ```
+
+---
+
+# About PraisonAI Editor
+
+Source: https://editor.praison.ai/docs/about
+
+> Learn about PraisonAI Editor (editor.praison.ai), maintained by PraisonAI and Mervin Praison.
+
+**PraisonAI Editor** (`https://editor.praison.ai`) is an open-source AI-powered audio and video editing CLI and Python library for transcribing media, detecting speech and music zones, separating stems, removing silence, and executing prompt-driven edit plans. Created and maintained by **PraisonAI** and **Mervin Praison**, it is part of the broader open-source PraisonAI ecosystem designed for developers, researchers, and AI builders.
+
+## Core Capabilities
+
+- **One-Command Media Cleanup**: Apply built-in presets for podcasts, meetings, courses, speech-only cuts, and silence removal.
+- **Content Detection & Stem Separation**: Combine ensemble audio detectors and Demix stem separation to isolate voice and music accurately.
+- **Prompt-Driven Agent Editing**: Generate reviewable JSON edit plans from natural-language prompts before rendering with FFmpeg.
+- **Extensible Python Protocols**: Swap transcribers, detectors, editors, and renderers via clean typed Python protocols.
+
+## Open Source & Ecosystem
+
+PraisonAI Editor is developed in the open on [GitHub](https://github.com/MervinPraison/praisonai-editor). Packages are distributed via [PyPI (praisonai-editor)](https://pypi.org/project/praisonai-editor/), and companion tools, agent frameworks, and UI components live across the [PraisonAI](https://praison.ai) and [PraisonAIUI](https://ui.praison.ai) documentation hubs.
+
+---
+
+# Contact PraisonAI Editor
+
+Source: https://editor.praison.ai/docs/contact
+
+> How to reach the PraisonAI Editor maintainers for bug reports, security disclosures, documentation fixes, and community support.
+
+**PraisonAI Editor** is maintained by the **PraisonAI** team. Use the channels below so your bug report, feature request, or inquiry reaches the right place promptly.
+
+## Bug Reports & Feature Requests
+
+- **GitHub Issues**: [MervinPraison/praisonai-editor/issues](https://github.com/MervinPraison/praisonai-editor/issues) — the fastest way to report bugs, propose enhancements, or suggest documentation improvements for `editor.praison.ai`.
+- **Source Repository & Contributions**: Explore the source code or open pull requests at [https://github.com/MervinPraison/praisonai-editor](https://github.com/MervinPraison/praisonai-editor).
+
+## Direct Email & Maintainer Channels
+
+- **General & Licensing Inquiries**: [contact@praison.com](mailto:contact@praison.com)
+- **Security Vulnerabilities**: Report privately via GitHub Security Advisories at [MervinPraison/praisonai-editor/security](https://github.com/MervinPraison/praisonai-editor/security) or email [contact@praison.com](mailto:contact@praison.com) with `[SECURITY]` in the subject line. Please do not open public issues for unpatched security flaws.
+- **Community Updates**: Follow [@MervinPraison on X](https://x.com/MervinPraison) and [@MervinPraison on YouTube](https://youtube.com/@MervinPraison) for release announcements and tutorials.
+- **PraisonAI Ecosystem**: Visit [praison.ai](https://praison.ai) and [docs.praison.ai](https://docs.praison.ai) for documentation across the wider PraisonAI platform.
+
+---
+
+# Privacy Policy
+
+Source: https://editor.praison.ai/docs/privacy
+
+> Privacy policy for the PraisonAI Editor documentation site (editor.praison.ai) and open-source software.
+
+*Last updated: December 2026*
+
+This privacy policy explains how the **PraisonAI Editor** documentation website (`https://editor.praison.ai`) and related open-source software handle data.
+
+## 1. Static Documentation Website (`editor.praison.ai`)
+
+- **No Tracking Cookies**: `editor.praison.ai` is a static documentation site generated with [PraisonAIUI](https://ui.praison.ai). It does not set advertising cookies, cross-site trackers, or third-party behavioral analytics cookies.
+- **Local Browser Preferences**: Display settings such as light or dark theme mode are stored locally in your browser's `localStorage` so your preference persists between visits. This data stays on your device.
+- **Infrastructure Logs**: Static assets are delivered via GitHub Pages and Cloudflare. Those providers may process standard HTTP connection metadata (such as IP address, user agent, and requested path) strictly to deliver content reliably and mitigate abuse under their respective privacy policies.
+- **External Links**: Following links to GitHub Issues, PyPI, npm, or WordPress.org takes you to third-party platforms governed by their own privacy policies.
+
+## 2. Software & Local Execution
+
+PraisonAI Editor runs in your own environment without background telemetry or phone-home analytics by default. Any external API keys, models, or remote hosts you configure are contacted only according to your explicit settings.
+
+## 3. Contact
+
+Questions about privacy or data handling for PraisonAI Editor can be emailed to [contact@praison.com](mailto:contact@praison.com) or raised via [https://github.com/MervinPraison/praisonai-editor](https://github.com/MervinPraison/praisonai-editor).
