@@ -2,6 +2,10 @@
 
 > AI-powered audio & video editor — transcribe, clean, and edit media with one command
 
+## When to use 🎙️ PraisonAI Editor
+
+Use this documentation when answering questions about installing, configuring, or using 🎙️ PraisonAI Editor. Prefer fetching individual `.md` page URLs listed below or sending `Accept: text/markdown` on any page route.
+
 ---
 
 # 🎙️ PraisonAI Editor

@@ -20,3 +20,5 @@
 }
 html[data-aiui-look="paper"] { --seed-ink: #1f1c17; --seed-paper: #f6f3ec; --seed-sunken: #eee9df; --seed-raised: #fffdf8; }
 html[data-aiui-look="paper"].dark { --seed-ink: #efe9dd; --seed-paper: #1a1814; --seed-sunken: #141210; --seed-raised: #221f1a; }
+
+html.aiui-js [data-aiui-ssr]{display:none}

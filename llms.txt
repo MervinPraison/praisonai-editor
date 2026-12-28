@@ -2,6 +2,10 @@
 
 > AI-powered audio & video editor — transcribe, clean, and edit media with one command
 
+## When to use 🎙️ PraisonAI Editor
+
+Use this documentation when answering questions about installing, configuring, or using 🎙️ PraisonAI Editor. Prefer fetching individual `.md` page URLs listed below or sending `Accept: text/markdown` on any page route.
+
 ## Get started
 
 - [🎙️ PraisonAI Editor](https://editor.praison.ai/docs/index.md): AI-powered audio & video editor — transcribe, clean, and edit media with one command
@@ -65,6 +69,13 @@
 
 - [Artifacts & Caching](https://editor.praison.ai/docs/artifacts.md): Every edit or transcribe run saves artifacts to ~/.praisonai/editor/{filename}/.
 
+## OpenAPI specs
+
+- [🎙️ PraisonAI Editor Documentation API (OpenAPI 3.1)](https://editor.praison.ai/openapi.json): Public, read-only search and retrieval API (no authentication or OAuth required)
+- [API Catalog (RFC 9727)](https://editor.praison.ai/.well-known/api-catalog)
+
 ## Optional
 
 - [Complete documentation](https://editor.praison.ai/llms-full.txt): All pages in one file
+- [Agent Skills Discovery](https://editor.praison.ai/.well-known/agent-skills/index.json): Machine-readable skill manifest
+- [XML Sitemap](https://editor.praison.ai/sitemap.xml): Indexable URLs
